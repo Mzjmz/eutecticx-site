@@ -8,8 +8,9 @@ import { LegalPage } from "./components/LegalPage";
 type Palette = "titanium-kapton" | "carbon-copper";
 
 function normalizeRoute(pathname: string): "/" | "/privacy" | "/terms" {
-  if (pathname === "/privacy") return "/privacy";
-  if (pathname === "/terms") return "/terms";
+  const clean = pathname.replace(/\/+$/, "") || "/";
+  if (clean === "/privacy") return "/privacy";
+  if (clean === "/terms") return "/terms";
   return "/";
 }
 
