@@ -1,0 +1,108 @@
+/* ==========================================================================
+   EutecticX (共晶万象) Material-Tech Design Tokens
+   Zero classic tech blue. Two calibrated industrial palettes:
+   1. titanium-kapton (default light): Titanium Ceramic × Polyimide Kapton Orange
+   2. carbon-copper (dark): Carbon Fiber Black × Molten Copper Laser
+   ========================================================================== */
+
+:root,
+[data-palette="titanium-kapton"] {
+  color-scheme: light;
+  --bg: #f8f8f6;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f1f0ec;
+  --bg-muted: #e9e7e1;
+  --bg-grid: rgba(18, 18, 20, 0.048);
+  --bg-glow: radial-gradient(760px 340px at 50% -60px, rgba(191, 64, 20, 0.08), transparent 72%);
+  --header-bg: rgba(248, 248, 246, 0.82);
+
+  --ink-1: #121214;
+  --ink-2: #4b4a52;
+  --ink-3: #6c6a73;
+
+  --border: rgba(18, 18, 20, 0.1);
+  --border-subtle: rgba(18, 18, 20, 0.06);
+  --border-strong: rgba(18, 18, 20, 0.2);
+
+  --primary: #141416;
+  --primary-fg: #fafaf8;
+  --primary-hover: #2a2a30;
+
+  --accent: #bf4014;
+  --accent-hover: #a5340d;
+  --accent-fg: #ffffff;
+  --accent-text: #9d2f0a;
+  --accent-soft: rgba(191, 64, 20, 0.09);
+  --accent-border: rgba(191, 64, 20, 0.28);
+
+  --sem-ok: #0a7452;
+  --sem-ok-bg: rgba(10, 116, 82, 0.1);
+  --sem-warn: #9a5b00;
+  --sem-warn-bg: rgba(154, 91, 0, 0.11);
+  --sem-err: #c42318;
+  --sem-err-bg: rgba(196, 35, 24, 0.1);
+
+  --code-bg: #141418;
+  --code-fg: #ecebe7;
+  --code-muted: #9a98a3;
+  --code-border: rgba(255, 255, 255, 0.09);
+
+  --shadow-sm: 0 1px 2px rgba(18, 18, 20, 0.05);
+  --shadow-md: 0 12px 32px -14px rgba(18, 18, 20, 0.14), 0 1px 3px rgba(18, 18, 20, 0.05);
+  --shadow-lg: 0 28px 64px -22px rgba(18, 18, 20, 0.2), 0 0 0 1px rgba(18, 18, 20, 0.07);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+}
+
+[data-palette="carbon-copper"] {
+  color-scheme: dark;
+  --bg: #09090b;
+  --bg-elevated: #121216;
+  --bg-subtle: #18181d;
+  --bg-muted: #202027;
+  --bg-grid: rgba(255, 255, 255, 0.045);
+  --bg-glow: radial-gradient(760px 340px at 50% -60px, rgba(242, 100, 48, 0.14), transparent 72%);
+  --header-bg: rgba(9, 9, 11, 0.8);
+
+  --ink-1: #f5f4f0;
+  --ink-2: #b4b2bc;
+  --ink-3: #83818d;
+
+  --border: rgba(255, 255, 255, 0.1);
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-strong: rgba(255, 255, 255, 0.2);
+
+  --primary: #f5f4f0;
+  --primary-fg: #0b0b0e;
+  --primary-hover: #e2e0d9;
+
+  --accent: #f26430;
+  --accent-hover: #ff7947;
+  --accent-fg: #09090b;
+  --accent-text: #ff8c61;
+  --accent-soft: rgba(242, 100, 48, 0.14);
+  --accent-border: rgba(242, 100, 48, 0.34);
+
+  --sem-ok: #34d399;
+  --sem-ok-bg: rgba(52, 211, 153, 0.12);
+  --sem-warn: #fbbf24;
+  --sem-warn-bg: rgba(251, 191, 36, 0.13);
+  --sem-err: #f87171;
+  --sem-err-bg: rgba(248, 113, 113, 0.13);
+
+  --code-bg: #0c0c0f;
+  --code-fg: #f0efe9;
+  --code-muted: #8a8896;
+  --code-border: rgba(255, 255, 255, 0.1);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 14px 36px -14px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --shadow-lg: 0 28px 68px -20px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
